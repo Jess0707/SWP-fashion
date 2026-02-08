@@ -1,0 +1,37 @@
+
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
+/* *{
+    margin: 0;
+    padding: 0;
+} */
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: #eeeeeefd;
+    background-color: black;
+    font-family:'Oswald' ;
+}
+
+
+@font-face {
+  font-family: 'UrbanJungle';
+  src: url('src/assets/fonts/urban_jungle/UrbanJungleDEMO.otf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+.font-UrbanJungle {
+  font-family: 'UrbanJungle', sans-serif;
+}
+.font-oswald{
+    font-family: 'Oswald', sans-serif;
+}
+
+/* Custom gradient utilities */
+.bg-gradient-radial {
+  background: radial-gradient(circle, var(--tw-gradient-stops));
+}

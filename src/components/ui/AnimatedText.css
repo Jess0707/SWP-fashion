@@ -1,0 +1,53 @@
+/* AnimatedText Component Styles */
+
+.animated-text {
+  will-change: transform, opacity, filter;
+  backface-visibility: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Character animation styles */
+.animated-text .char {
+  display: inline-block;
+  will-change: transform, opacity;
+}
+
+/* Prevent text selection during animations */
+.animated-text.animating {
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+}
+
+/* Ensure proper spacing for split character animations */
+.animated-text .char:last-child {
+  margin-right: 0;
+}
+
+/* Performance optimizations */
+.animated-text * {
+  transform: translateZ(0);
+}
+
+/* Base styles for different animation types */
+.animated-text[data-animation="typewriter"] {
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.animated-text[data-animation="elastic"] {
+  transform-origin: left center;
+}
+
+.animated-text[data-animation="splitChars"] .char {
+  transform-origin: center bottom;
+}
+
+/* Smooth transitions for hover states */
+.animated-text:hover {
+  transition: all 0.3s ease;
+}
+
+
